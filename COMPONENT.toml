@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-ipcs"
+version = "0.1.0"
+description = "ipcs — show information on System V and POSIX IPC facilities (util-linux port)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ipcs"
+
+[contract]
+provides = ["sigmaos-ipcs"]
+depends_on = []
+
+[maturity]
+level = "stable"
+tested = true
