@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-ipcs
+# AGENTS.md — SigmaOS-SigmaOS-ipcs
 
 ## Build & Test
 

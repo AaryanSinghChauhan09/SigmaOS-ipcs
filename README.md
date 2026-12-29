@@ -1,4 +1,4 @@
-# SigmaOS-ipcs
+# SigmaOS-SigmaOS-ipcs
 
 `ipcs` — show information on System V and POSIX IPC facilities.
 Faithful Rust port of util-linux `ipcs(8)` 2.41.3.
