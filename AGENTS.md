@@ -56,3 +56,8 @@ cargo fmt --check
 - `-i` uses `strtos32_or_err` (base 10, range INT32); `4294967295`
   wraps via `as i32` like C.
 - Byte-oriented diagnostics: non-UTF8 argv prints raw bytes.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-ipcs-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.
