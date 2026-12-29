@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-ipcs
+# STATUS — SigmaOS-ipcs
 
 Faithful Rust port of util-linux `ipcs(8)` 2.41.3
 (`sys-utils/ipcs.c` + `sys-utils/ipcutils.c` + `lib/strutils.c`).
