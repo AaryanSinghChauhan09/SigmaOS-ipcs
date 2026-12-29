@@ -81,7 +81,7 @@ fn test_get_info_live_system() {
     let sem = ip::ipc_sem_get_info(-1);
     for d in &shm {
         assert!(d.perm.id >= 0);
-        assert!(d.segsz > 0 || d.segsz == 0);
+        assert!(d.segsz > 0);
     }
     for d in &msg {
         assert!(d.perm.id >= 0);
