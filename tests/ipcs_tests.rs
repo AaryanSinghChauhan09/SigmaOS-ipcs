@@ -24,7 +24,13 @@ fn test_ipc_print_size_units() {
     let k = ip::ipc_print_size(ip::IPC_UNIT_KB, Some(b"max size"), 2048, Some(b"\n"), 0);
     assert_eq!(k, b"max size (kbytes) = 2\n");
     // default prints raw number, " = " separator
-    let d = ip::ipc_print_size(ip::IPC_UNIT_DEFAULT, Some(b"used space"), 99, Some(b" bytes\n"), 0);
+    let d = ip::ipc_print_size(
+        ip::IPC_UNIT_DEFAULT,
+        Some(b"used space"),
+        99,
+        Some(b" bytes\n"),
+        0,
+    );
     assert_eq!(d, b"used space = 99 bytes\n");
     // label ending in '=' prints verbatim
     let e = ip::ipc_print_size(ip::IPC_UNIT_BYTES, Some(b"bytes="), 7, Some(b"\t"), 0);
@@ -55,7 +61,13 @@ fn test_ipc_print_perms_layout() {
     assert_eq!(s.matches("root").count(), 4, "got: {:?}", s);
     assert!(s.ends_with('\n'));
     // unknown uid falls back to decimal number
-    let is2 = ip::IpcStat { uid: 999999, gid: 999999, cuid: 999999, cgid: 999999, ..is.clone() };
+    let is2 = ip::IpcStat {
+        uid: 999999,
+        gid: 999999,
+        cuid: 999999,
+        cgid: 999999,
+        ..is.clone()
+    };
     let p2 = ip::ipc_print_perms(&is2);
     let s2 = String::from_utf8_lossy(&p2);
     assert!(s2.contains("999999"), "got: {:?}", s2);
