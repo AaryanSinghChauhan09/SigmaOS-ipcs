@@ -80,9 +80,10 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: sigmaos-ipcs reports status of System V IPC facilities: shared
- memory segments, semaphore arrays, and message queues, with limits
- and per-object detail. Faithful port of util-linux ipcs(1).
+Description: Report status of System V IPC facilities
+ sigmaos-ipcs is a faithful port of util-linux ipcs(8): report
+ shared memory, semaphore, and message queue status from
+ /proc/sysvipc with limits, creator, and pid views.
 EOF
 
 mkdir -p "$OUT"
