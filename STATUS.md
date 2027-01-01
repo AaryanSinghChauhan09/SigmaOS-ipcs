@@ -33,3 +33,13 @@ Faithful Rust port of util-linux `ipcs(8)` 2.41.3
 - POSIX shm/mqueue/semaphore *listing* — upstream `ipcs` only reads
   SysV objects (the `posix_ipc_*_get_info` helpers exist in
   ipcutils.c for `ipcrm`, not `ipcs`).
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `stable`
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
