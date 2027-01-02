@@ -1,6 +1,7 @@
 ## SigmaOS-ipcs
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ipcs — Development Plan
 - [ipcs_Wiki](ipcs_Wiki.md) — SigmaOS-ipcs Component Wiki
 
 ## Fleet
